@@ -17,7 +17,7 @@
 ![md Image](https://raw.githubusercontent.com/matwindow/OS2/refs/heads/main/svg/fileicons/-md.svg)
 
 # Introduction
-###### [Try Out The Project]
+[Try Out The Project]
 
 Welcome to the main [MatOS 2.0] Wiki!
 
