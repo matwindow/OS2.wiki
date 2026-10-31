@@ -1,1 +1,1 @@
-s
+[Try Out<img src="https://raw.githubusercontent.com/matwindow/OS2/refs/heads/main/svg/extra/start.svg" width="30" height="30" align="center">](https://matwindow.github.io/OS2/controled.html)
