@@ -2,4 +2,6 @@
 
 
 
-<img width="335" height="292" alt="image" src="https://github.com/user-attachments/assets/6fdc0893-dcea-4710-ba41-4e234c0305cb" />
+
+<img width="344" height="243" alt="image" src="https://github.com/user-attachments/assets/fb364585-196f-498f-8df4-a778f1ee9e35" />
+credit [@Luna-the-cat123 on yt](https://www.youtube.com/@Luna-the-cat123/shorts) for cat image
